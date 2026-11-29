@@ -2,3 +2,5 @@ out/
 *.class
 data/
 *.zip
+.DS_Store
+javafx-sdk-*/
