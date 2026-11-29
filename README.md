@@ -1,3 +1,15 @@
+
+### Windows users (Important)
+
+Before compiling the application, open PowerShell in the project folder and run:
+
+```powershell
+Get-ChildItem -Path "javafx-sdk-27" -Recurse | Unblock-File
+```
+
+This removes the Windows security block from downloaded JavaFX files.
+
+
 # My Shop App
 
 This is a little shop game on your computer.
