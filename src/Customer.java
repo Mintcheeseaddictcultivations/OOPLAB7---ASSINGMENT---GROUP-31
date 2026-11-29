@@ -63,5 +63,3 @@ public class Customer extends User {
                 + "\"user_mobile\":\"" + userMobile + "\"}";
     }
 }
-
-// This files adds Customer, Admin, Product and Order model classes
