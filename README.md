@@ -1,6 +1,3 @@
-
-### Windows users (Important)
-
 Before compiling the application, open PowerShell in the project folder and run:
 
 ```powershell
