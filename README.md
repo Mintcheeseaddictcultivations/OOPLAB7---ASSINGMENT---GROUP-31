@@ -1,9 +1,29 @@
-# E-Commerce System (OOP Assignment 3)
+# My Shop App
 
-Run from the `ecommerce` folder (so `data/` is created next to it):
+This is a little shop game on your computer.
+You type numbers and words, and the shop talks back!
 
-    javac -cp "<javafx-lib>/*" --module-path <javafx-lib> --add-modules javafx.controls,javafx.swing -d out src/*.java
-    java  --module-path <javafx-lib> --add-modules javafx.controls,javafx.swing -cp out Main
+## What you need
+1. **Java** (17 or newer).
+2. **JavaFX** (free download from Gluon, so the app can draw pictures).
 
-Put your product CSV files in `data/product/`.
-Default admin: `admin` / `admin123`.
+## How to start
+Open the terminal inside this folder (the folder that has `src` inside).
+
+**1. Get the app ready:**
+```bash
+mkdir -p out
+javac --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swing -d out src/*.java
+```
+
+**2. Open the shop:**
+```bash
+java --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swing -cp out Main
+```
+
+*(If your JavaFX is in another place, change `"javafx-sdk-27/lib"` to your JavaFX `lib` folder. If you use Java 24 or newer, you can add `--enable-native-access=javafx.graphics` after `java`.)*
+
+## How to play
+- **Boss login (Admin):** type `1`, then type `admin admin123`.
+- **Add shop items:** put `.csv` files inside `data/product/` before you start.
+- **Pictures & save files:** the app makes a `data/` folder by itself. Chart pictures go inside `data/figure/`.
