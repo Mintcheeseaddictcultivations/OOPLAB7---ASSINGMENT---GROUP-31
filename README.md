@@ -22,6 +22,8 @@ Open the terminal inside this folder (the folder that has `src` inside).
 **1. Get the app ready:**
 ```bash
 mkdir -p out
+```
+```
 javac --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swing -d out src/*.java
 ```
 
@@ -29,8 +31,11 @@ javac --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swi
 ```bash
 java --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swing -cp out Main
 ```
-
-*(If your JavaFX is in another place, change `"javafx-sdk-27/lib"` to your JavaFX `lib` folder. If you use Java 24 or newer, you can add `--enable-native-access=javafx.graphics` after `java`.)*
+If you use Java 24 or newer:
+```bash
+java --enable-native-access=javafx.graphics --module-path "javafx-sdk-27/lib" --add-modules javafx.controls,javafx.swing -cp out Main
+```
+*(If your JavaFX is in another place, change `"javafx-sdk-27/lib"` to your JavaFX `lib` folder.)*
 
 ## How to play
 - **Boss login (Admin):** type `1`, then type `admin admin123`.
