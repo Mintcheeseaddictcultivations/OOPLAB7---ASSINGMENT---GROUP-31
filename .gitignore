@@ -1,6 +1,9 @@
 out/
 *.class
-data/
+data/*
+!data/product/
+data/product/*
+!data/product/sample_products.csv
 *.zip
 .DS_Store
 javafx-sdk-*/

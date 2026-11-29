@@ -1,0 +1,11 @@
+pro_id,pro_model,pro_category,pro_name,pro_current_price,pro_raw_price,pro_discount,pro_likes_count
+p_1001,XM5,Electronics,Sony WH-1000XM5 Wireless Headphones,299.00,399.00,25.0,1540
+p_1002,MBP14,Electronics,Apple MacBook Pro 14 M4,1599.00,1999.00,20.0,3210
+p_1003,DJ101,Clothing,Classic Denim Jacket,45.00,90.00,50.0,640
+p_1004,TS202,Clothing,Organic Cotton Oversized T-Shirt,14.00,40.00,65.0,980
+p_1005,LW301,Accessories,Minimalist Leather Wallet,24.00,60.00,60.0,420
+p_1006,SG404,Accessories,Polarized Aviator Sunglasses,35.00,100.00,65.0,815
+p_1007,RN501,Shoes,AirStride Running Sneakers,78.00,120.00,35.0,1120
+p_1008,BT602,Shoes,Waterproof Chelsea Boots,112.00,140.00,20.0,530
+p_1009,KB701,Electronics,Mechanical Wireless Keyboard,63.00,90.00,30.0,745
+p_1010,BP808,Accessories,Everyday Travel Backpack,38.00,110.00,65.5,1290
